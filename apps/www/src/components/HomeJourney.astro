@@ -8,7 +8,7 @@ import tradesUrl from '../scene/trades-crew.js?url';
 import sceneUrl from '../scene/house-scene.js?url';
 import '../styles/home-journey.css';
 
-const lead = 'Mantenimiento de casas y propiedades en Pinamar: pintura, hidrolavado, plomería, gas, fumigaciones, jardinería, herrería, durlock y carpintería para casas, comercios e inmobiliarias de Pinamar. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.';
+const lead = 'Mantenimiento de casas y propiedades en Pinamar: pintura, hidrolavado, plomería, gas, fumigaciones, jardinería, herrería, durlock, carpintería y movimientos de suelo para casas, comercios e inmobiliarias de Pinamar. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.';
 // Line icons for the service dock (24px grid, stroked with currentColor). The three herrería stops share the hammer.
 const icons: Record<string, string> = {
   pintura: '<rect x="4" y="3" width="14" height="6" rx="1.5"/><path d="M18 6h2v5h-8v3"/><rect x="10.5" y="14" width="3" height="7" rx="1"/>',
@@ -20,6 +20,7 @@ const icons: Record<string, string> = {
   herreria: '<path d="M13.5 3.5 20 10l-2.6 2.6-6.5-6.5z"/><path d="m13.3 8.6-9 9a1.8 1.8 0 0 0 2.6 2.6l9-9"/>',
   durlock: '<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18"/><path d="M14.5 7h.01M14.5 12h.01M14.5 17h.01"/>',
   electricidad: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/>',
+  'movimientos-de-suelo': '<path d="M3 19h18"/><rect x="4" y="13" width="9" height="4" rx="2"/><path d="M6 13V9h4l2 4"/><path d="M12 11 17 5l3 4"/><path d="M20 9v3h-3"/>',
   carpinteria: '<rect x="3" y="4.5" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="15.5" width="18" height="4" rx="1"/>'
 };
 const iconFor = (id: string) => icons[id.startsWith('herreria') ? 'herreria' : id];
