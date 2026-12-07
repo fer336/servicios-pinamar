@@ -10,6 +10,7 @@ export const SERVICE_SLUG = {
   HERRERIA: 'herreria',
   DURLOCK: 'durlock',
   CARPINTERIA: 'carpinteria',
+  MOVIMIENTOS_DE_SUELO: 'movimientos-de-suelo',
   ELECTRICIDAD: 'electricidad'
 } as const;
 

@@ -1,6 +1,7 @@
 export type JourneyStopId =
   | 'pintura' | 'hidrolavado' | 'plomeria' | 'gas' | 'electricidad' | 'fumigaciones' | 'jardineria'
-  | 'herreria-rejas' | 'herreria-carteles' | 'herreria-techos' | 'durlock' | 'carpinteria';
+  | 'herreria-rejas' | 'herreria-carteles' | 'herreria-techos' | 'durlock' | 'carpinteria'
+  | 'movimientos-de-suelo';
 
 // Camera framing exactly as shipped in the design package: [angle, targetX, targetY, targetZ, lift, span].
 export type JourneyCamera = readonly [number, number, number, number, number, number];
@@ -16,7 +17,7 @@ export interface JourneyStop {
 
 // Order matters: it is the chooser order and the index the 3D scene uses for its worker crew.
 // Electricidad (index 4) is the package's seventh crew member, moved next to Gas.
-// Stops 8-12 are drawn by src/scene/trades-crew.js.
+// Stops 8-13 are drawn by src/scene/trades-crew.js.
 export const journeyStops: JourneyStop[] = [
   {
     id: 'pintura',
@@ -113,5 +114,13 @@ export const journeyStops: JourneyStop[] = [
     description: 'El carpintero coloca y clava las tablas del deck de madera sobre los tirantes. Consultá por decks, pérgolas y trabajos de madera a medida.',
     href: '/servicios/carpinteria/',
     camera: [0.55, -4.3, 0.45, 5.6, 0.45, 6.4]
+  },
+  {
+    id: 'movimientos-de-suelo',
+    service: 'Movimientos de suelo',
+    place: 'El terreno del fondo',
+    description: 'Desde la cabina, el operario de la pala mecánica carga tierra, rellena el bajo junto a la casa y nivela el terreno. Consultá por nivelación, relleno y limpieza de terreno.',
+    href: '/servicios/movimientos-de-suelo/',
+    camera: [3.0, 1.9, 0.7, -5.3, 0.3, 7.6]
   }
 ];

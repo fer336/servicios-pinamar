@@ -11,6 +11,7 @@ export type ServiceSlug =
   | "herreria"
   | "durlock"
   | "carpinteria"
+  | "movimientos-de-suelo"
   | "electricidad";
 export const SERVICE_SLUGS: ServiceSlug[] = [
   "gas",
@@ -22,6 +23,7 @@ export const SERVICE_SLUGS: ServiceSlug[] = [
   "herreria",
   "durlock",
   "carpinteria",
+  "movimientos-de-suelo",
   "electricidad",
 ];
 
@@ -35,6 +37,7 @@ export const SERVICE_TITLES: Record<string, string> = {
   herreria: "Herrería",
   durlock: "Durlock",
   carpinteria: "Carpintería",
+  "movimientos-de-suelo": "Movimientos de suelo",
   electricidad: "Electricidad",
 };
 

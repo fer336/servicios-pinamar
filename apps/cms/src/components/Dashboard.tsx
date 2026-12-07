@@ -43,6 +43,7 @@ const TABS: { key: Tab; label: string }[] = [
   { key: "herreria", label: "Herrería" },
   { key: "durlock", label: "Durlock" },
   { key: "carpinteria", label: "Carpintería" },
+  { key: "movimientos-de-suelo", label: "Movimientos de suelo" },
   { key: "electricidad", label: "Electricidad" },
 ];
 

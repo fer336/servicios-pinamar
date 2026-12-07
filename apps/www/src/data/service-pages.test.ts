@@ -109,4 +109,15 @@ for (const field of ['title', 'description', 'h1', 'lead'] as const) {
 assert.equal(/matricul/i.test(JSON.stringify(electricidad)), false, 'electricidad: no license claim');
 assert.match(homeSource, /\/servicios\/electricidad\//, 'home must link electricidad');
 
+// Movimientos de suelo: only the works the user confirmed ("Nivelación y relleno, Limpieza de terreno").
+const suelo = servicePages.find((page) => page.slug === 'movimientos-de-suelo') as any;
+assert.ok(suelo, 'missing service page: movimientos-de-suelo');
+const sueloText = JSON.stringify(suelo).toLowerCase();
+for (const term of ['nivelación', 'relleno', 'limpieza de terreno', 'pala mecánica']) {
+  assert.ok(sueloText.includes(term), `movimientos-de-suelo must mention "${term}"`);
+}
+assert.equal(/excava|zanj|escombro|precio|\$/i.test(JSON.stringify(suelo)), false, 'movimientos-de-suelo: no unconfirmed works and no prices');
+assert.ok(llms.includes('/servicios/movimientos-de-suelo/'), 'llms.txt must list /servicios/movimientos-de-suelo/');
+assert.match(homeSource, /\/servicios\/movimientos-de-suelo\//, 'home must link movimientos de suelo');
+
 console.log('service-pages.test.ts: ok');

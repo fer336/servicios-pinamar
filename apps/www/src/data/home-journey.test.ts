@@ -6,11 +6,11 @@ import { journeyStops } from './home-journey.ts';
 // The original services with Electricidad after Gas, then three herrería stops, durlock and carpintería.
 assert.deepEqual(
   journeyStops.map((stop) => stop.service),
-  ['Pintura', 'Hidrolavado', 'Plomería', 'Gas', 'Electricidad', 'Fumigaciones', 'Jardinería y poda', 'Herrería · Rejas', 'Herrería · Carteles', 'Herrería · Techos', 'Durlock', 'Carpintería']
+  ['Pintura', 'Hidrolavado', 'Plomería', 'Gas', 'Electricidad', 'Fumigaciones', 'Jardinería y poda', 'Herrería · Rejas', 'Herrería · Carteles', 'Herrería · Techos', 'Durlock', 'Carpintería', 'Movimientos de suelo']
 );
 assert.deepEqual(
   journeyStops.slice(7).map((stop) => stop.href),
-  ['/servicios/herreria/', '/servicios/herreria/', '/servicios/herreria/', '/servicios/durlock/', '/servicios/carpinteria/']
+  ['/servicios/herreria/', '/servicios/herreria/', '/servicios/herreria/', '/servicios/durlock/', '/servicios/carpinteria/', '/servicios/movimientos-de-suelo/']
 );
 assert.equal(journeyStops[4].href, '/servicios/electricidad/');
 // User: "no pongas nada en detalle solo que hacenos electricidad domesti a y de obras nuevas".
@@ -49,6 +49,9 @@ assert.equal((trades.match(/^\s*\['[^']+', '[^']+'\],?$/gm) || []).length, journ
 // The package electrician (crew index 6) plays the Electricidad stop, right after Gas.
 assert.ok(scene.includes('const crew=[...base.slice(0,4),base[6],base[4],base[5],'), 'electricidad must use the package electrician');
 assert.ok(trades.includes('sparks.push'), 'welders throw sparks');
+// S3: an excavator with its operator in the cab.
+assert.ok(trades.includes('function buildExcavator('), 'the excavator is drawn');
+assert.ok(trades.includes('operator'), 'someone drives the excavator');
 assert.ok(scene.includes('buildTradesCrew(scene)'), 'the scene builds the new trades');
 for (const name of ['mobileSpans', 'mobileHalfHeights']) {
   const values = scene.match(new RegExp(`const ${name}=\\[([^\\]]+)\\]`))?.[1].split(',') ?? [];
