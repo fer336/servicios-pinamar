@@ -6,6 +6,7 @@ import herreria from './herreria.json';
 import fumigaciones from './fumigaciones.json';
 import hidrolavado from './hidrolavado.json';
 import jardineria from './jardineria.json';
+import movimientosDeSuelo from './movimientos-de-suelo.json';
 import pintura from './pintura.json';
 import plomeria from './plomeria.json';
 import type { ServiceSlug, TrabajoItem } from './api';
@@ -24,6 +25,7 @@ export const trabajosFiles: Record<ServiceSlug, TrabajosFile> = {
   herreria: herreria as TrabajosFile,
   hidrolavado: hidrolavado as TrabajosFile,
   jardineria: jardineria as TrabajosFile,
+  'movimientos-de-suelo': movimientosDeSuelo as TrabajosFile,
   pintura: pintura as TrabajosFile,
   plomeria: plomeria as TrabajosFile
 };

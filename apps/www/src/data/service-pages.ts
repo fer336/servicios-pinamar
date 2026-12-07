@@ -732,6 +732,72 @@ export const servicePages = [
       ['¿Pueden reparar un deck existente?', 'Sí. Mandanos fotos del deck y el profesional evalúa el cambio de tablas, el refuerzo de la estructura y el tratamiento de la madera.'],
       ['¿Qué zonas cubren?', 'Pinamar, Cariló, Valeria del Mar y Ostende.']
     ]
+  },
+  {
+    slug: 'movimientos-de-suelo',
+    shortName: 'Movimientos de suelo',
+    serviceType: 'Movimientos de suelo',
+    title: 'Movimientos de Suelo en Pinamar | Nivelación y Relleno',
+    description: 'Movimientos de suelo en Pinamar: nivelación de terrenos, relleno con tierra o tosca y limpieza de terreno con pala mecánica o tractor. Presupuesto por WhatsApp.',
+    h1: 'Movimientos de suelo en Pinamar: nivelación, relleno y limpieza de terreno',
+    eyebrow: 'Pala mecánica y tractor',
+    lead: 'Movimientos de suelo en Pinamar para nivelar y rellenar terrenos y dejar el lote limpio, con pala mecánica o tractor según el trabajo. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
+    image: '/images/servicio-movimientos-de-suelo-3d.webp',
+    imageAlt: 'Ilustración 3D de una pala mecánica con su operario nivelando el terreno detrás de una casa entre pinos',
+    intent: 'movimientos de suelo en Pinamar',
+    covers: [
+      'Nivelación de terrenos y patios.',
+      'Relleno de bajos con tierra o tosca.',
+      'Limpieza de terreno: malezas, raíces y restos de vegetación.',
+      'Trabajo con pala mecánica o tractor según el terreno.'
+    ],
+    situations: [
+      'El terreno tiene bajos donde se junta el agua.',
+      'Querés emparejar el patio antes de parquizar o hacer un deck.',
+      'Compraste un lote y hay que limpiarlo antes de empezar.',
+      'El terreno quedó desparejo después de una obra.'
+    ],
+    process: howWeWork,
+    sections: [
+      {
+        slug: 'nivelacion-y-relleno',
+        title: 'Nivelación y relleno de terrenos',
+        eyebrow: 'Terreno parejo',
+        body: [
+          'Nivelación de terrenos, patios y lotes con pala mecánica o tractor. Los bajos se rellenan con tierra o tosca y después se empareja la superficie.',
+          'Mandanos fotos del terreno y una idea de la superficie, y el profesional te prepara el presupuesto.'
+        ],
+        bullets: [
+          'Nivelación de terrenos y patios.',
+          'Relleno de bajos con tierra o tosca.',
+          'Terreno parejo para parquizar o seguir la obra.'
+        ]
+      },
+      {
+        slug: 'limpieza-de-terreno',
+        title: 'Limpieza de terreno',
+        eyebrow: 'Lote listo',
+        body: [
+          'Limpieza de lotes y terrenos: se retiran malezas, raíces y restos de vegetación para dejar el terreno listo para nivelar, parquizar o empezar una obra.'
+        ],
+        bullets: [
+          'Limpieza de lotes y terrenos.',
+          'Retiro de malezas, raíces y restos de vegetación.'
+        ]
+      }
+    ],
+    gallery: {
+      eyebrow: 'Trabajos realizados',
+      title: 'Algunos de nuestros movimientos de suelo',
+      description: 'Nivelación, relleno y limpieza de terrenos en propiedades de Pinamar y la zona.'
+    },
+    faqs: [
+      ['¿Hacen movimientos de suelo en Pinamar?', 'Sí. Te conectamos con profesionales que nivelan, rellenan y limpian terrenos con pala mecánica o tractor en Pinamar, Cariló, Valeria del Mar y Ostende.'],
+      ['¿Con qué se rellena un terreno?', 'Los bajos se rellenan con tierra o tosca. El profesional te indica cuál conviene según el terreno y lo que vas a hacer después.'],
+      ['¿Hacen limpieza de lotes?', 'Sí. Se retiran malezas, raíces y restos de vegetación para dejar el lote listo para nivelar, parquizar o empezar una obra.'],
+      ['¿Puedo pedir presupuesto con fotos?', 'Sí. Mandanos fotos del terreno y una idea de la superficie por WhatsApp y coordinamos una visita si hace falta.'],
+      ['¿Qué zonas cubren?', 'Pinamar, Cariló, Valeria del Mar y Ostende.']
+    ]
   }
 ] as const;
 

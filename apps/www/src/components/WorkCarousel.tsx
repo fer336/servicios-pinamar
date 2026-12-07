@@ -19,6 +19,7 @@ const SERVICE_LABEL = {
   herreria: 'Herrería',
   durlock: 'Durlock',
   carpinteria: 'Carpintería',
+  'movimientos-de-suelo': 'Movimientos de suelo',
   electricidad: 'Electricidad'
 } as const;
 const INITIAL_VISIBLE_BY_MEDIA = {
