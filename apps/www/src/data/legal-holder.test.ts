@@ -11,11 +11,11 @@ assert.equal(legalHolder.email, 'info@serviciospinamar.com');
 
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8');
 
-// Every page shows the holder through the shared footer.
+// The shared footer keeps the contact email but never shows the holder's
+// personal name, CUIT or home address; those stay on the legal pages only.
 const footer = read('../components/Footer.astro');
-assert.match(footer, /legalHolder\.name/);
-assert.match(footer, /legalHolder\.cuit/);
-assert.match(footer, /legalHolder\.address/);
+assert.equal(/legalHolder\.(name|cuit|address)/.test(footer), false);
+assert.equal(footer.includes('Corbeta Belfast'), false);
 assert.match(footer, /mailto:\$\{legalHolder\.email\}/);
 
 // Legal and contact pages identify the holder instead of a generic "Pinamar" domicile.
