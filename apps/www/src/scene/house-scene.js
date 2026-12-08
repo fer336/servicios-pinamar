@@ -1,7 +1,7 @@
 // Shared geometry for the orbital overview and the service detail cameras.
 // Derived from the design package's scene.js (sha256 e2750e9b...). Local changes: the house now stands on a
-// sunny pine forest (dense pines, undergrowth, forest floor) with warm light, and five more trades
-// (src/scene/trades-crew.js) work in the front garden, on the right and on the back wall, and an excavator levels the ground behind it.
+// sunny pine forest (dense pines, undergrowth, forest floor) with warm light, and three more trades
+// (src/scene/trades-crew.js) work in the front garden and on the back wall, and an excavator levels the ground behind it.
 function buildHouseViewer(host) {
   const T = THREE;
   const scene = new T.Scene();
@@ -70,8 +70,8 @@ function buildHouseViewer(host) {
   box(3.98,.40,-2.1,.10,.59,.10,0xc1a560);
   // The entry paving continues as a trail through the front clearing.
   for(let i=0;i<5;i++)box(3.25,.015,5.76+i*.51,1.13,.08,.37,0xd3ceba);
-  // Ground taken by the trades' work (fence, sign table, roof structure, drywall, deck, excavator): no plants there.
-  const sites=[[-1,6.5,1.7],[1.7,6.9,1.3],[5.9,6.2,1.9],[-1.4,-3.6,1.5],[-4.3,5.4,1.8],[2.0,-5.6,2.6]];
+  // Ground taken by the trades' work (fence, drywall, deck, excavator): no plants there.
+  const sites=[[-1,6.5,1.7],[-1.4,-3.6,1.5],[-4.3,5.4,1.8],[2.0,-5.6,2.6]];
   const onSite=(x,z,pad=0)=>sites.some(([sx,sz,r])=>Math.hypot(x-sx,z-sz)<r+pad);
   let seed=42;
   function random(){seed=seed*16807%2147483647;return seed/2147483647}
@@ -159,8 +159,8 @@ function buildHouseViewer(host) {
     const landscapeHalfHeight=Math.max(pose.span/2/aspect,pose.span*.29);
     // Mobile has a dedicated scene area, clear of the description and controls.
     const compact=matchMedia('(max-width:780px), (max-width:1000px) and (max-height:550px)').matches;
-    const mobileSpans=[4.4,4.8,3.8,4.4,3.8,5.8,5.4,4.2,3.5,5.2,4.8,4.4,4.9];
-    const mobileHalfHeights=[1.75,1.7,1.65,1.85,1.7,2.8,2.55,1.75,1.4,2.2,2.2,1.55,2.1];
+    const mobileSpans=[4.4,4.8,3.8,4.4,3.8,5.8,5.4,4.2,4.8,4.4,4.9];
+    const mobileHalfHeights=[1.75,1.7,1.65,1.85,1.7,2.8,2.55,1.75,2.2,1.55,2.1];
     const shown=Math.max(0,active);
     const tourHalf=compact?Math.max(mobileSpans[shown]/2/aspect,mobileHalfHeights[shown]):Math.min(landscapeHalfHeight,pose.span*.41);
     const half=landscapeHalfHeight+(tourHalf-landscapeHalfHeight)*pose.tour;

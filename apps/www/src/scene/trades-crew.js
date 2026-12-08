@@ -1,24 +1,22 @@
-// Six more trades for the home journey, drawn in the same procedural style as the vendored crew.js (which stays
-// byte-identical): herrería (fence, sign, roof structure), durlock, carpintería and an excavator for movimientos de suelo. Same contract as buildCrew:
+// Four more trades for the home journey, drawn in the same procedural style as the vendored crew.js (which stays
+// byte-identical): herrería (the front fence), durlock, carpintería and an excavator for movimientos de suelo. Same contract as buildCrew:
 // each entry is {root, update(elapsed) -> {done, label}, duration}; every figure faces local -Z.
 function buildTradesCrew(scene) {
   const T = THREE, cube = new T.BoxGeometry(), sphere = new T.SphereGeometry(1, 8, 6), cylinder = new T.CylinderGeometry(1, 1, 1, 8);
   const materials = new Map(), glows = new Map(), up = new T.Vector3(0, 1, 0);
   const clamp = (value) => Math.max(0, Math.min(1, value));
-  // [x, y, z, rotation]: the fence and the sign stand in the front garden, the roof structure on the right,
-  // the drywall on the back wall of the house and the new deck in the front-left garden.
-  const placements = [[-1.0, 0, 6.0, Math.PI], [1.7, 0, 6.2, Math.PI], [4.5, 1.0, 6.2, -Math.PI / 2], [-1.4, 0, -3.62, Math.PI], [-4.3, 0, 6.4, 0]];
-  const shirts = [0x5d6f7a, 0x7a5f4c, 0x4f6a73, 0xb9a27c, 0x8a6a3e];
+  // [x, y, z, rotation]: the fence stands in the front garden, the drywall on the back wall of the house
+  // and the new deck in the front-left garden. Herrería is a single stop, played by the fence welder.
+  const placements = [[-1.0, 0, 6.0, Math.PI], [-1.4, 0, -3.62, Math.PI], [-4.3, 0, 6.4, 0]];
+  const shirts = [0x5d6f7a, 0xb9a27c, 0x8a6a3e];
   const navy = 0x354746, metal = 0xabb7ae, steel = 0x5b6567, rubber = 0x394746, orange = 0xd99648;
   const messages = [
     ['Soldando los barrotes de la reja', 'Reja terminada'],
-    ['Soldando el marco del cartel', 'Cartel terminado'],
-    ['Soldando las correas de perfil C', 'Estructura de techo terminada'],
     ['Colocando la placa de durlock', 'Junta masillada · placa terminada'],
     ['Colocando las tablas del deck', 'Deck de madera terminado'],
     ['Cargando tierra con la pala mecánica', 'Terreno relleno y nivelado']
   ];
-  const durations = [9, 8, 9.5, 10, 10];
+  const durations = [9, 10, 10];
 
   const trades = placements.map(([x, y, z, rotation], job) => {
     const root = new T.Group(); root.position.set(x, y, z); root.rotation.y = rotation; scene.add(root);
@@ -45,7 +43,7 @@ function buildTradesCrew(scene) {
     const fixedBlock = (color, x, y, z, w, h, d) => block(color, x, y, z, w, h, d, root);
 
     // Figure, as in crew.js: legs, torso, head, headgear and two arms solved towards one grip point.
-    const welder = job < 3, kneeling = job === 4;
+    const welder = job === 0, kneeling = job === 2;
     const skin = job % 2 ? 0xb58264 : 0xc79a7b, shirt = shirts[job];
     const crouch = kneeling ? .33 : 0, waist = .87 - crouch, shoulder = 1.34 - crouch;
     for (const side of [-1, 1]) {
@@ -65,8 +63,8 @@ function buildTradesCrew(scene) {
       block(0x4f6b3c, 0, shoulder + .25, -.178, .17, .065, .012);
     } else {
       for (const side of [-1, 1]) block(0xdace8e, side * .14, waist + .29, .133, .042, .43, .012);
-      ball(job === 3 ? 0xf1e4b9 : orange, 0, shoulder + .35, 0, .17, .112, .165);
-      block(job === 3 ? 0xd7c9a0 : orange, 0, shoulder + .318, -.028, .347, .035, .34);
+      ball(job === 1 ? 0xf1e4b9 : orange, 0, shoulder + .35, 0, .17, .112, .165);
+      block(job === 1 ? 0xd7c9a0 : orange, 0, shoulder + .318, -.028, .347, .035, .34);
     }
     const arms = [-1, 1].map((side) => ({ side, upper: rod(shirt, [0, 0, 0], [0, .1, 0], .08), lower: rod(shirt, [0, 0, 0], [0, .1, 0], .063), glove: ball(welder ? 0x8a5a36 : rubber, 0, 0, 0, .073, .075, .081) }));
 
@@ -81,8 +79,8 @@ function buildTradesCrew(scene) {
     if (welder) {
       tip(rubber, [0, -.07, .05], [0, .05, -.05], .03);
       tip(metal, [0, .05, -.05], [0, .02, -.2], .016);
-      fixedBlock(0x3d5f7a, .75, (job === 2 ? -1 : 0) + .2, .25, .3, .36, .42);
-      fixedBlock(0xd99648, .75, (job === 2 ? -1 : 0) + .3, .036, .08, .05, .012);
+      fixedBlock(0x3d5f7a, .75, .2, .25, .3, .36, .42);
+      fixedBlock(0xd99648, .75, .3, .036, .08, .05, .012);
       arc = glowing(sphere, 0xeaf6ff);
       const streak = new T.CylinderGeometry(1, 1, 1, 4);
       for (let i = 0; i < 30; i++) {
@@ -93,7 +91,7 @@ function buildTradesCrew(scene) {
         });
       }
     }
-    const floor = job === 2 ? -1 : 0;
+    const floor = 0;
     function weld(point, time, on) {
       arc.visible = on && Math.sin(time * 47) > -.55;
       arc.position.set(...point);
@@ -108,7 +106,7 @@ function buildTradesCrew(scene) {
       }
     }
     const pieces = [];
-    let hose = null, drill = null, trowel = null, boardB = null, panel = null;
+    let hose = null, drill = null, trowel = null, boardB = null;
 
     if (job === 0) {
       // Fence: posts and rails are in place; each vertical bar appears as it is welded to the top rail.
@@ -123,43 +121,6 @@ function buildTradesCrew(scene) {
       }
       hose = rod(rubber, [.75, .3, .25], [0, .6, -.3], .02, root);
     } else if (job === 1) {
-      // Welding table with the sign frame lying on it; the steel plate goes on once the frame is closed.
-      fixedBlock(0x5f5953, 0, .76, -.78, 1.5, .05, .78);
-      for (const [lx, lz] of [[-.68, -.44], [.68, -.44], [-.68, -1.12], [.68, -1.12]]) fixed(steel, [lx, 0, lz], [lx, .74, lz], .025);
-      const corners = [[-.56, -.5], [.56, -.5], [.56, -1.06], [-.56, -1.06], [-.56, -.5]];
-      const steps = 26, perimeter = [];
-      for (let e = 0; e < 4; e++) {
-        const [ax, az] = corners[e], [bx, bz] = corners[e + 1];
-        const n = Math.round(steps * Math.hypot(bx - ax, bz - az) / 3.36);
-        for (let s = 0; s < n; s++) perimeter.push([ax + (bx - ax) * s / n, az + (bz - az) * s / n, ax + (bx - ax) * (s + 1) / n, az + (bz - az) * (s + 1) / n]);
-      }
-      perimeter.forEach(([ax, az, bx, bz], i) => {
-        const seg = fixed(steel, [ax, .81, az], [bx, .81, bz], .022);
-        pieces.push({ meshes: [seg], at: .3 + i / perimeter.length * 5.6, x: (ax + bx) / 2, z: (az + bz) / 2 });
-      });
-      panel = new T.Group(); root.add(panel);
-      block(0x173f38, 0, .835, -.78, 1.06, .014, .5, panel);
-      for (let row = 0; row < 2; row++) for (let c = 0; c < (row ? 5 : 7); c++) block(0xf1e4b9, -.36 + c * .12 + row * .06, .845, -.68 - row * .17, .08, .008, .08, panel);
-      hose = rod(rubber, [.75, .3, .25], [0, .6, -.3], .02, root);
-    } else if (job === 2) {
-      // Scaffold under the worker; square tube posts and beams, then C purlins welded one by one, then the sheets.
-      for (const [sx, sz] of [[-.38, -.32], [.38, -.32], [-.38, .38], [.38, .38]]) fixed(metal, [sx, -1, sz], [sx, -.04, sz], .022);
-      fixed(metal, [-.38, -.9, .38], [.38, -.1, .38], .015); fixed(metal, [-.38, -.1, -.32], [.38, -.9, -.32], .015);
-      fixedBlock(0x8a7f68, 0, -.03, 0, .86, .06, .8);
-      for (const px of [-1.2, 1.2]) for (const pz of [-.55, -2.45]) fixedBlock(steel, px, .22, pz, .11, 2.44, .11);
-      for (const pz of [-.55, -2.45]) fixedBlock(steel, 0, 1.46, pz, 2.6, .13, .09);
-      for (let i = 0; i < 7; i++) {
-        const px = -1.08 + i * .36;
-        const web = fixedBlock(0x6f7a7a, px, 1.58, -1.5, .025, .11, 1.98);
-        const flange = fixedBlock(0x6f7a7a, px + .025, 1.63, -1.5, .05, .018, 1.98);
-        pieces.push({ meshes: [web, flange], at: i * .98, x: px });
-      }
-      for (let s = 0; s < 3; s++) {
-        const sheet = fixedBlock(s % 2 ? 0x9aa9a8 : 0xa8b5b2, -.87 + s * .87, 1.7, -1.5, .9, .025, 2.2);
-        pieces.push({ meshes: [sheet], at: 7.2 + s * .45, sheet: true });
-      }
-      hose = rod(rubber, [.75, -.7, .25], [0, .9, -.3], .02, root);
-    } else if (job === 3) {
       // Drywall on the back wall: studs, a first board already screwed, the second one slides in, then compound.
       for (const sx of [-1.0, 0, 1.0]) fixedBlock(0x9aa4a3, sx, 1.35, -.565, .05, 2.25, .02);
       fixedBlock(0xd5d3c9, -.5, 1.35, -.54, .99, 2.2, .025);
@@ -179,7 +140,7 @@ function buildTradesCrew(scene) {
       rod(0x7d5a3c, [0, -.06, 0], [0, .04, -.04], .02, trowel);
       block(metal, 0, .05, -.07, .24, .13, .008, trowel);
       fixedBlock(0xd8d4c8, .7, .14, .1, .32, .28, .32); fixedBlock(0xfaf8f0, .7, .285, .1, .28, .01, .28);
-    } else if (job === 4) {
+    } else if (job === 2) {
       // Deck: the joists are down; each board drops into place and gets nailed at the near joist.
       for (const jz of [-.5, -1.15, -1.8]) fixedBlock(0x7a5a3a, 0, .06, jz, 2.3, .1, .08);
       for (let i = 0; i < 11; i++) {
@@ -207,29 +168,6 @@ function buildTradesCrew(scene) {
         weld(point, time, welding);
       }
       if (job === 1) {
-        const welding = time < 6, closing = time >= 6 && working;
-        let current = pieces[0];
-        pieces.forEach((piece) => { piece.meshes[0].visible = time >= piece.at; if (time >= piece.at) current = piece; });
-        panel.visible = time >= 6.3;
-        panel.position.y = .3 * (1 - clamp((time - 6.3) / .4));
-        const point = [current.x, .83, current.z];
-        bodyX = current.x * .45;
-        grip = welding ? [point[0], .98, point[2] + .16] : [0, .98, -.55];
-        tool.rotation.x = -.8; tool.visible = welding || !working;
-        weld(point, time, welding && time > .3);
-        if (closing) label = 'Colocando la chapa con el logo';
-      }
-      if (job === 2) {
-        const i = Math.min(6, Math.floor(time / .98)), phase = (time - i * .98) / .98, welding = time < 6.86 && phase > .15 && phase < .85;
-        pieces.forEach((piece) => piece.meshes.forEach((m) => m.visible = time >= piece.at));
-        const purlin = pieces[i];
-        const point = [purlin.x, 1.53, -.6];
-        bodyX = Math.max(-.25, Math.min(.25, purlin.x * .25));
-        grip = time < 6.86 ? [point[0] + .02 * Math.sin(time * 8), 1.5, -.42] : [0, 1.2, -.45];
-        weld(point, time, welding);
-        if (time >= 6.86 && working) label = 'Colocando las chapas del techo';
-      }
-      if (job === 3) {
         const slide = clamp(time / 1.6);
         boardB.position.x = .5 + (1 - slide) * (1 - slide) * 1.1;
         pieces.forEach((piece) => piece.meshes[0].visible = time >= piece.at);
@@ -245,7 +183,7 @@ function buildTradesCrew(scene) {
           if (working) label = 'Pasando la llana con masilla en la junta';
         }
       }
-      if (job === 4) {
+      if (job === 2) {
         const i = Math.min(10, Math.floor(time / .82)), phase = (time - i * .82) / .82;
         pieces.forEach((piece) => {
           const m = piece.meshes[0]; m.visible = time >= piece.at;
@@ -260,7 +198,7 @@ function buildTradesCrew(scene) {
       body.position.x = bodyX;
       const g = [grip[0] - bodyX, grip[1], grip[2]];
       tool.position.set(...g);
-      if (hose) setRod(hose, job === 2 ? [.75, -.7, .25] : [.75, .3, .25], grip, .02);
+      if (hose) setRod(hose, [.75, .3, .25], grip, .02);
       for (const arm of arms) {
         const side = arm.side;
         const hand = [g[0] + side * .055, g[1] + (side < 0 ? .08 : -.03), g[2] + (side < 0 ? -.065 : .035)];
@@ -274,7 +212,7 @@ function buildTradesCrew(scene) {
     root.visible = false; update(0);
     return { root, update, duration };
   });
-  trades.push(buildExcavator(T, scene, materials, messages[5]));
+  trades.push(buildExcavator(T, scene, materials, messages[3]));
   return trades;
 }
 

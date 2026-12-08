@@ -9,7 +9,7 @@ import sceneUrl from '../scene/house-scene.js?url';
 import '../styles/home-journey.css';
 
 const lead = 'Mantenimiento de casas y propiedades en Pinamar: pintura, hidrolavado, plomería, gas, electricidad, planos, fumigaciones, jardinería, herrería, durlock, carpintería y movimientos de suelo para casas, comercios e inmobiliarias. También trabajamos en Cariló, Valeria del Mar y Ostende.';
-// Line icons for the service dock (24px grid, stroked with currentColor). The three herrería stops share the hammer.
+// Line icons for the service dock (24px grid, stroked with currentColor).
 const icons: Record<string, string> = {
   pintura: '<rect x="4" y="3" width="14" height="6" rx="1.5"/><path d="M18 6h2v5h-8v3"/><rect x="10.5" y="14" width="3" height="7" rx="1"/>',
   hidrolavado: '<path d="M12 3c3 4 6 7.2 6 10.5a6 6 0 0 1-12 0C6 10.2 9 7 12 3z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/>',
@@ -23,7 +23,6 @@ const icons: Record<string, string> = {
   'movimientos-de-suelo': '<path d="M3 19h18"/><rect x="4" y="13" width="9" height="4" rx="2"/><path d="M6 13V9h4l2 4"/><path d="M12 11 17 5l3 4"/><path d="M20 9v3h-3"/>',
   carpinteria: '<rect x="3" y="4.5" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="15.5" width="18" height="4" rx="1"/>'
 };
-const iconFor = (id: string) => icons[id.startsWith('herreria') ? 'herreria' : id];
 ---
 <section id="inicio" class="hj" data-stops={JSON.stringify(journeyStops)} data-scripts={JSON.stringify([threeUrl, crewUrl, tradesUrl, sceneUrl])}>
   <div class="journey">
@@ -31,11 +30,10 @@ const iconFor = (id: string) => icons[id.startsWith('herreria') ? 'herreria' : i
       <div id="viewer">
         <div class="sky" aria-hidden="true"><div class="sun"></div><div class="beams"></div><div class="forest"><i class="f1"></i><i class="f2"></i><i class="f3"></i><b class="floor"></b></div><i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i></div>
         <div class="frame"><span class="viewLabel" aria-live="polite">Vista general</span><button id="reset" type="button" hidden>↺ Vista general</button></div>
-        <button id="enterTour" class="enterTour" type="button">Recorrer en 3D <span aria-hidden="true">→</span></button>
         <div id="visual" role="img" aria-label="Casa costera con deck, jardín y pinos en tres dimensiones">
           <img class="poster" src="/images/home-journey-poster.webp" alt="" width="903" height="551" fetchpriority="high" decoding="async" />
         </div>
-        <div class="viewFoot"><span>Casa en el bosque</span><span>Pinamar · Cariló · Valeria del Mar · Ostende</span></div>
+        <div class="viewFoot"><span>Pinamar · Cariló · Valeria del Mar · Ostende</span></div>
       </div>
       <div class="sheet">
         <button class="sheetHandle" type="button" aria-expanded="false" aria-label="Ver más información"><span></span></button>
@@ -48,15 +46,15 @@ const iconFor = (id: string) => icons[id.startsWith('herreria') ? 'herreria' : i
           <a id="serviceLink" class="serviceLink" href={journeyStops[0].href}>Más sobre pintura →</a>
           <a id="quote" class="pill" href={whatsapp} target="_blank" rel="noopener">Consultar por WhatsApp ↗</a>
           <p class="partner-note">{partnerNote}</p>
-          <span class="hint">Tocá la casa para recorrer los servicios en 3D</span>
+          <span class="hint">Tocá la casa o elegí un servicio para ver cómo se hace</span>
         </div>
         <div class="chooser" id="explorar">
           <span id="progress">Explorar por servicio</span>
           <div class="stepNav" aria-label="Recorrer servicios"><button id="previousService" type="button" aria-label="Servicio anterior" disabled>←</button><button id="nextService" type="button" aria-label="Servicio siguiente">→</button></div>
           <div id="choices" role="group" aria-label="Elegí un servicio">
             {journeyStops.map((stop) => (
-              <a href={stop.href} aria-current="false" data-group={stop.id.startsWith('herreria') ? 'herreria' : undefined} title={stop.service}>
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" set:html={iconFor(stop.id)} /><i class="dot" aria-hidden="true"></i><span class="lbl">{stop.service}</span>
+              <a href={stop.href} aria-current="false" title={stop.service}>
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" set:html={icons[stop.id]} /><i class="dot" aria-hidden="true"></i><span class="lbl">{stop.service}</span>
               </a>
             ))}
           </div>

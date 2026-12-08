@@ -3,14 +3,15 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { journeyStops } from './home-journey.ts';
 
-// The original services with Electricidad after Gas, then three herrería stops, durlock and carpintería.
+// The original services with Electricidad after Gas, then one herrería stop, durlock, carpintería and movimientos de suelo.
+// User: "unificaria herreria en uno solo no en los 3 solo pondria herreria."
 assert.deepEqual(
   journeyStops.map((stop) => stop.service),
-  ['Pintura', 'Hidrolavado', 'Plomería', 'Gas', 'Electricidad', 'Fumigaciones', 'Jardinería y poda', 'Herrería · Rejas', 'Herrería · Carteles', 'Herrería · Techos', 'Durlock', 'Carpintería', 'Movimientos de suelo']
+  ['Pintura', 'Hidrolavado', 'Plomería', 'Gas', 'Electricidad', 'Fumigaciones', 'Jardinería y poda', 'Herrería', 'Durlock', 'Carpintería', 'Movimientos de suelo']
 );
 assert.deepEqual(
   journeyStops.slice(7).map((stop) => stop.href),
-  ['/servicios/herreria/', '/servicios/herreria/', '/servicios/herreria/', '/servicios/durlock/', '/servicios/carpinteria/', '/servicios/movimientos-de-suelo/']
+  ['/servicios/herreria/', '/servicios/durlock/', '/servicios/carpinteria/', '/servicios/movimientos-de-suelo/']
 );
 assert.equal(journeyStops[4].href, '/servicios/electricidad/');
 // User: "no pongas nada en detalle solo que hacenos electricidad domesti a y de obras nuevas".
@@ -65,6 +66,10 @@ const client = readFileSync(new URL('../scripts/home-journey.js', import.meta.ur
 assert.equal(/addEventListener\('scroll'/.test(client), false, 'page scroll must not drive the journey');
 assert.ok(client.includes("host.addEventListener('click'"), 'tapping the house opens the tour');
 assert.ok(client.includes('hj-touring'), 'the page is locked while the tour is open');
-assert.ok(journeyComponent.includes('id="enterTour"'), 'there is a visible button to open the tour');
+// User: "deberias quitar lo que dice 'Recorrido 3d' tambien quita lo que dice 'casa en el bosque'".
+assert.equal(journeyComponent.includes('id="enterTour"'), false, 'no "Recorrer en 3D" button');
+assert.equal(/Recorr(er|ido) en 3D/i.test(journeyComponent), false, 'no "Recorrer en 3D" copy');
+assert.equal(/Casa en el bosque/i.test(journeyComponent), false, 'no "Casa en el bosque" label');
+assert.equal(client.includes('#enterTour'), false, 'the client does not look for the removed button');
 
 console.log('home-journey data ok');
