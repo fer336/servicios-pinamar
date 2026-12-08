@@ -77,7 +77,9 @@ for (const service of servicePages) {
   const [firstSentence, ...rest] = lead.split(/(?<=\.)\s/);
   assert.match(firstSentence, /Pinamar/, `${slug}: lead must open with Pinamar`);
   assert.equal(otherZones.test(firstSentence), false, `${slug}: other zones go after the first sentence`);
-  assert.match(rest.join(' '), /Cariló, Valeria del Mar, Ostende y el resto de la costa/, `${slug}: lead must close with the rest of the coverage`);
+  assert.match(rest.join(' '), /Cariló, Valeria del Mar y Ostende\.$/, `${slug}: lead must close with the rest of the coverage`);
+  // seo-geo-servicios S3: coverage is exactly the four zones, never an open-ended "resto de la costa".
+  assert.equal(/resto de la costa/.test(lead), false, `${slug}: lead must not claim coverage beyond the four zones`);
 }
 
 // Services the professionals do not offer: no automated/electric gates and no plastic-wood decks anywhere on the site.
@@ -121,3 +123,12 @@ assert.ok(llms.includes('/servicios/movimientos-de-suelo/'), 'llms.txt must list
 assert.match(homeSource, /\/servicios\/movimientos-de-suelo\//, 'home must link movimientos de suelo');
 
 console.log('service-pages.test.ts: ok');
+
+// seo-geo-servicios S2: the new services show their own image, not the generic 3D poster.
+for (const slug of ['herreria', 'durlock', 'electricidad', 'carpinteria', 'movimientos-de-suelo']) {
+  const service = servicePages.find((page) => page.slug === slug) as { image: string; imageAlt: string };
+  assert.equal(service.image, `/images/servicio-${slug}.webp`, `${slug}: must use its own image`);
+  assert.ok(statSync(join(wwwRoot, 'public', service.image)).isFile(), `${slug}: image file missing`);
+  assert.equal(/3D/.test(service.imageAlt), false, `${slug}: alt still describes the 3D poster`);
+  assert.ok(home.includes(`image: '/images/servicio-${slug}.webp'`), `${slug}: home card must use its own image`);
+}

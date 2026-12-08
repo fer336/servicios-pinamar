@@ -87,7 +87,7 @@ export const journeyStops: JourneyStop[] = [
     id: 'herreria-carteles',
     service: 'Herrería · Carteles',
     place: 'El taller',
-    description: 'El herrero suelda el marco del cartel en la mesa de trabajo y le coloca la chapa. También hacemos parrillas y trabajos de herrería a medida.',
+    description: 'El herrero suelda el marco del cartel en la mesa de trabajo y le coloca la chapa. Consultá también por parrillas y trabajos de herrería a medida.',
     href: '/servicios/herreria/',
     camera: [0.45, 1.7, 0.85, 6.8, 0.42, 5.6]
   },
@@ -111,7 +111,7 @@ export const journeyStops: JourneyStop[] = [
     id: 'carpinteria',
     service: 'Carpintería',
     place: 'El deck del jardín',
-    description: 'El carpintero coloca y clava las tablas del deck de madera sobre los tirantes. Consultá por decks, pérgolas y trabajos de madera a medida.',
+    description: 'El carpintero coloca y clava las tablas del deck de madera sobre los tirantes. Consultá por decks, pérgolas y trabajos en madera a medida.',
     href: '/servicios/carpinteria/',
     camera: [0.55, -4.3, 0.45, 5.6, 0.45, 6.4]
   },

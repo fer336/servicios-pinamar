@@ -22,7 +22,7 @@ export const servicePages = [
     description: 'Pintores en Pinamar para casas, departamentos y locales: pintura interior y exterior, frentes, rejas y mantenimiento. Presupuesto por WhatsApp.',
     h1: 'Pintores en Pinamar para casas, locales y propiedades',
     eyebrow: 'Pintura interior y exterior',
-    lead: 'Pintores en Pinamar para pintura interior, exterior, retoques y mantenimiento, con terminaciones prolijas pensadas para el sol, la humedad y el salitre de Pinamar. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
+    lead: 'Pintores en Pinamar para pintura interior, exterior, retoques y mantenimiento, con terminaciones prolijas pensadas para el sol, la humedad y el salitre de la costa. También trabajamos en Cariló, Valeria del Mar y Ostende.',
     image: '/images/servicio-pintura.webp',
     imageAlt: 'Servicio de pintura interior y exterior en una propiedad de Pinamar',
     intent: 'pintura en Pinamar',
@@ -45,7 +45,7 @@ export const servicePages = [
       description: 'Pintura interior, exterior y mantenimiento de superficies en propiedades de la costa.'
     },
     faqs: [
-      ['¿Trabajan como pintores en Pinamar para casas y locales?', 'Sí. Te conectamos con profesionales que realizan pintura interior y exterior para casas, locales y propiedades en Pinamar, Cariló, Valeria del Mar y Ostende.'],
+      ['¿Hacen pintura en casas y locales de Pinamar?', 'Sí. Te conectamos con profesionales que realizan pintura interior y exterior para casas, locales y propiedades en Pinamar, Cariló, Valeria del Mar y Ostende.'],
       ['¿Puedo pedir presupuesto enviando fotos?', 'Sí. Podés mandar fotos o videos por WhatsApp para una primera evaluación y coordinamos visita si hace falta.'],
       ['¿Trabajan en propiedades que no están habitadas todo el año?', 'Sí. Coordinamos el acceso y el seguimiento para propietarios, administradores o inmobiliarias.'],
       ['¿Qué zonas cubre el servicio de pintura?', 'Trabajamos en Pinamar, Cariló, Valeria del Mar y Ostende.']
@@ -59,12 +59,12 @@ export const servicePages = [
     description: 'Hidrolavado en Pinamar para techos, tejas, fachadas, decks, veredas y pisos. Limpieza exterior de casas y locales. Presupuesto por WhatsApp.',
     h1: 'Hidrolavado en Pinamar para techos, fachadas, pisos y decks',
     eyebrow: 'Limpieza exterior de propiedades',
-    lead: 'Hidrolavado en Pinamar para recuperar techos, tejas, fachadas, decks y pisos castigados por la arena, la humedad, las hojas de los pinos y el clima de Pinamar. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
+    lead: 'Hidrolavado en Pinamar para recuperar techos, tejas, fachadas, decks y pisos castigados por la arena, la humedad, las hojas de los pinos y el clima de la costa. También trabajamos en Cariló, Valeria del Mar y Ostende.',
     image: '/images/servicio-hidrolavado.webp',
     imageAlt: 'Hidrolavado de superficies exteriores en una propiedad de Pinamar',
     intent: 'hidrolavado en Pinamar',
     covers: [
-      'Hidrolavados de fachadas, muros y frentes de propiedades.',
+      'Hidrolavado de fachadas, muros y frentes de propiedades.',
       'Limpieza de veredas, entradas, patios, pisos exteriores y decks.',
       'Hidrolavado de techos y superficies con suciedad acumulada.',
       'Preparación de exteriores antes de pintar o hacer mantenimiento.'
@@ -83,20 +83,20 @@ export const servicePages = [
     },
     faqs: [
       ['¿Qué superficies pueden hidrolavar?', 'Fachadas, techos, veredas, pisos, decks, muros y otras superficies exteriores aptas para este tipo de limpieza.'],
-      ['¿El hidrolavado sirve para preparar superficies antes de pintar?', 'Sí. En muchos casos los hidrolavados ayudan a preparar superficies exteriores antes de pintar o hacer mantenimiento.'],
+      ['¿El hidrolavado sirve para preparar superficies antes de pintar?', 'Sí. En muchos casos el hidrolavado ayuda a preparar superficies exteriores antes de pintar o hacer mantenimiento.'],
       ['¿Atienden casas de alquiler temporario?', 'Sí. Trabajamos con propietarios, inmobiliarias y administradores de propiedades en la zona.'],
       ['¿En qué zonas hacen hidrolavado?', 'En Pinamar, Cariló, Valeria del Mar y Ostende.']
     ]
   },
   {
     slug: 'gas',
-    shortName: 'Gasista',
+    shortName: 'Gas',
     serviceType: 'Servicio de gas',
     title: 'Gasista Matriculado en Pinamar | Instalaciones y Pérdidas de Gas',
     description: 'Gasista matriculado en Pinamar para instalaciones, revisiones, pérdidas de gas y mantenimiento de artefactos en casas y locales. Presupuesto por WhatsApp.',
     h1: 'Gasista matriculado en Pinamar para instalaciones, revisiones y pérdidas de gas',
     eyebrow: 'Instalaciones y revisión de gas',
-    lead: 'Gasista matriculado en Pinamar para instalación, revisión, reparación y mantenimiento de gas, con comunicación clara desde el primer contacto. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
+    lead: 'Gasista matriculado en Pinamar para instalación, revisión, reparación y mantenimiento de gas, con comunicación clara desde el primer contacto. También trabajamos en Cariló, Valeria del Mar y Ostende.',
     image: '/images/servicio-gas.webp',
     imageAlt: 'Trabajo de gas y mantenimiento seguro para una propiedad de Pinamar',
     intent: 'gasista en Pinamar',
@@ -121,7 +121,7 @@ export const servicePages = [
     process: howWeWork,
     faqs: [
       ['¿Realizan instalaciones de gas en Pinamar?', 'Sí. Atendemos instalaciones, revisiones y mantenimiento de gas en Pinamar, Cariló, Valeria del Mar y Ostende.'],
-      ['¿Elaboran planos de gas para ampliaciones o viviendas nuevas?', 'Sí. Como gasista matriculado elaboramos y presentamos planos de gas (NAG 200 e IRAM 4504) para ampliaciones y nuevas viviendas, listos para presentar ante Obras Particulares.'],
+      ['¿Elaboran planos de gas para ampliaciones o viviendas nuevas?', 'Sí. El gasista matriculado asignado elabora y firma planos de gas (NAG 200 e IRAM 4504) para ampliaciones y viviendas nuevas, listos para Obras Particulares.'],
       ['¿Puedo coordinar si no estoy en la propiedad?', 'Sí. Coordinamos acceso con propietarios, administradores o inmobiliarias cuando corresponde.'],
       ['¿Puedo consultar por un gasista en Pinamar para revisar una instalación existente?', 'Sí. Podés consultar por revisión de conexiones, artefactos y puntos vinculados al servicio de gas.'],
       ['¿Qué zonas cubre el servicio de gas?', 'Pinamar, Cariló, Valeria del Mar y Ostende.']
@@ -135,9 +135,9 @@ export const servicePages = [
     description: 'Electricista en Pinamar para electricidad domiciliaria y de obras nuevas en casas y propiedades. Presupuesto por WhatsApp.',
     h1: 'Electricista en Pinamar: electricidad domiciliaria y de obras nuevas',
     eyebrow: 'Electricidad',
-    lead: 'Electricistas en Pinamar para trabajos de electricidad domiciliaria y de obras nuevas. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
-    image: '/images/home-journey-poster.webp',
-    imageAlt: 'Ilustración 3D de una casa de la costa con deck y pérgola de madera entre pinos',
+    lead: 'Electricistas en Pinamar para trabajos de electricidad domiciliaria y de obras nuevas. También trabajamos en Cariló, Valeria del Mar y Ostende.',
+    image: '/images/servicio-electricidad.webp',
+    imageAlt: 'Electricista con guantes aislantes conectando cables en un tablero eléctrico de una casa de la costa',
     intent: 'electricista en Pinamar',
     covers: [
       'Electricidad domiciliaria.',
@@ -166,7 +166,7 @@ export const servicePages = [
     description: 'Plomero en Pinamar: destapaciones de cañerías, inodoros y desagües, pérdidas de agua, filtraciones, reparaciones e instalaciones. Presupuesto por WhatsApp.',
     h1: 'Plomero en Pinamar para destapaciones, pérdidas de agua y reparaciones',
     eyebrow: 'Instalaciones y reparaciones de agua',
-    lead: 'Plomero en Pinamar para destapaciones, pérdidas de agua, filtraciones, instalaciones, reparaciones y mantenimiento general en casas y locales de Pinamar. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
+    lead: 'Plomero en Pinamar para destapaciones, pérdidas de agua, filtraciones, instalaciones, reparaciones y mantenimiento general en casas y locales. También trabajamos en Cariló, Valeria del Mar y Ostende.',
     image: '/images/servicio-plomeria.webp',
     imageAlt: 'Trabajo de plomería y mantenimiento para una casa en Pinamar',
     intent: 'plomería en Pinamar',
@@ -223,7 +223,7 @@ export const servicePages = [
     description: 'Planos de gas en Pinamar, planos sanitarios y de agua corriente para ampliaciones y viviendas nuevas, listos para Obras Particulares. Presupuesto por WhatsApp.',
     h1: 'Planos de gas, sanitarios y de agua corriente en Pinamar',
     eyebrow: 'Planos y trámites',
-    lead: 'Elaboramos planos de gas, planos sanitarios y planos de agua corriente en Pinamar para ampliaciones y viviendas nuevas, con firma de gasista matriculado y orientación para la presentación ante Obras Particulares de Pinamar. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
+    lead: 'Planos de gas, planos sanitarios y planos de agua corriente en Pinamar para ampliaciones y viviendas nuevas, elaborados y firmados por gasista matriculado y orientación para la presentación ante Obras Particulares de Pinamar. También trabajamos en Cariló, Valeria del Mar y Ostende.',
     image: '/images/servicio-planos.svg',
     imageAlt: 'Planos técnicos de gas, sanitarios y agua corriente para una propiedad de Pinamar',
     intent: 'planos en Pinamar',
@@ -235,7 +235,7 @@ export const servicePages = [
     covers: [
       'Planos de gas para ampliaciones y nuevas viviendas.',
       'Planos sanitarios para obras, reformas y regularizaciones.',
-      'Planos de agua corriente, incluidas las bajadas de luz y agua corriente.',
+      'Planos de agua corriente, incluidas las bajadas de luz y agua.',
       'Orientación para la presentación y el seguimiento ante Obras Particulares.',
       'Coordinación remota con propietarios, inmobiliarias y administradores.'
     ],
@@ -249,7 +249,7 @@ export const servicePages = [
     subtypes: [
       { slug: 'planos-de-gas', name: 'Planos de gas', description: 'Elaboración de planos de gas según NAG 200 e IRAM 4504 para ampliaciones y nuevas viviendas, listos para presentar ante Obras Particulares.' },
       { slug: 'planos-sanitarios', name: 'Planos sanitarios', description: 'Planos sanitarios de desagües cloacales y pluviales para obras, reformas y regularizaciones en propiedades de la costa.' },
-      { slug: 'planos-agua-corriente', name: 'Planos de agua corriente', description: 'Planos de la instalación de agua corriente, incluidas las bajadas de luz y agua corriente, para viviendas y locales.' }
+      { slug: 'planos-agua-corriente', name: 'Planos de agua corriente', description: 'Planos de la instalación de agua corriente, incluidas las bajadas de luz y agua, para viviendas y locales.' }
     ],
     sections: [
       {
@@ -258,7 +258,7 @@ export const servicePages = [
         eyebrow: 'NAG 200 e IRAM 4504',
         body: [
           'El plano de gas documenta la instalación proyectada y la existente, con el trazado de cañerías, artefactos, ventilaciones y la ubicación del medidor. Se elabora según la NAG 200, la norma que regula las instalaciones de gas en edificios y viviendas, y se respetan las especificaciones de IRAM 4504 para conductos y ventilación de los artefactos.',
-          'Los planos se dibujan en escala 1:100, la escala habitual para la presentación ante Obras Particulares, con el detalle necesario para que la instalación pueda verificarse durante la obra y en la habilitación final. Como gasista matriculado asumimos la firma y la responsabilidad técnica de la documentación.',
+          'Los planos se dibujan en escala 1:100, la escala habitual para la presentación ante Obras Particulares, con el detalle necesario para que la instalación pueda verificarse durante la obra y en la habilitación final. El gasista matriculado asignado firma la documentación y asume su responsabilidad técnica.',
           'Si la propiedad ya tiene instalación de gas y la obra la modifica, el plano incluye el estado existente y el proyectado, que es lo que suele pedir el municipio al aprobar ampliaciones, refacciones o nuevas viviendas.'
         ],
         bullets: [
@@ -275,7 +275,7 @@ export const servicePages = [
         eyebrow: 'Desagües cloacales y pluviales',
         body: [
           'El plano sanitario documenta los desagües cloacales y pluviales de la propiedad: el recorrido de las cañerías, las pendientes, los artefactos sanitarios y el punto de conexión con la red. Es uno de los planos que más se piden al ampliar, reformar o construir, porque define cómo se comportan las instalaciones de la casa en el día a día.',
-          'Incluye el detalle de cada ambiente con baño, cocina o lavadero, la ventilación de las cañerías y la vinculación con el colector o la cámara de inspección existente. Ese nivel de detalle evita problemas de pendientes, retrolavados y olores cuando la obra está terminada.',
+          'Incluye el detalle de cada ambiente con baño, cocina o lavadero, la ventilación de las cañerías y la vinculación con el colector o la cámara de inspección existente. Ese nivel de detalle evita problemas de pendientes, reflujos y olores cuando la obra está terminada.',
           'También relevamos el estado existente cuando la propiedad ya tiene instalaciones y necesita regularizar su documentación ante el municipio.'
         ],
         bullets: [
@@ -318,7 +318,7 @@ export const servicePages = [
     description: 'Fumigación en Pinamar con certificado: mosquitos, cucarachas, hormigas, roedores y exclusión de murciélagos en casas y alquileres. Presupuesto por WhatsApp.',
     h1: 'Fumigaciones en Pinamar con certificado: mosquitos, plagas y murciélagos',
     eyebrow: 'Control de plagas',
-    lead: 'Fumigación de mosquitos, fumigaciones y control de plagas en Pinamar: un profesional asignado revisa tu propiedad, aplica el tratamiento y entrega un certificado del trabajo realizado. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
+    lead: 'Fumigación de mosquitos y control de plagas en Pinamar: un profesional asignado revisa tu propiedad, aplica el tratamiento y entrega un certificado del trabajo realizado. También trabajamos en Cariló, Valeria del Mar y Ostende.',
     image: '/images/servicio-fumigaciones.webp',
     imageAlt: 'Técnico instalando una red de exclusión en el alero de una casa de Pinamar mientras los murciélagos salen al atardecer',
     intent: 'fumigaciones en Pinamar',
@@ -421,7 +421,7 @@ export const servicePages = [
     description: 'Poda de pinos y tala de árboles en Pinamar, corte de pasto, parquización y mantenimiento de jardines para casas y propiedades. Presupuesto por WhatsApp.',
     h1: 'Poda de pinos, jardinería y parquización en Pinamar',
     eyebrow: 'Jardines y parques',
-    lead: 'Jardineros en Pinamar para podar pinos y árboles, cortar el pasto, parquizar y mantener tu jardín prolijo todo el año, incluso si no vivís en la propiedad. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
+    lead: 'Jardineros en Pinamar para podar pinos y árboles, cortar el pasto, parquizar y mantener tu jardín prolijo todo el año, incluso si no vivís en la propiedad. También trabajamos en Cariló, Valeria del Mar y Ostende.',
     image: '/images/servicio-jardineria.webp',
     imageAlt: 'Jardinero cortando el pasto con una cortadora roja frente a una casa de madera entre pinos y el mar',
     intent: 'jardinería en Pinamar',
@@ -436,7 +436,7 @@ export const servicePages = [
     situations: [
       'El pasto y los árboles crecieron durante el invierno.',
       'Querés parquizar un terreno o renovar el jardín.',
-      'Una poda se hizo necesaria por ramas cerca del techo o del tendido eléctrico.',
+      'Hay ramas cerca del techo o del tendido eléctrico.',
       'Un temporal dejó un árbol caído o ramas grandes partidas en el terreno.',
       'Administrás una propiedad a distancia y necesitás mantenimiento periódico.'
     ],
@@ -494,7 +494,7 @@ export const servicePages = [
     faqs: [
       ['¿Hacen poda de árboles en Pinamar?', 'Sí. El profesional poda árboles, arbustos y setos, y retira los restos. Para ramas cerca de tendidos eléctricos, coordinamos con el profesional asignado.'],
       ['¿Pueden retirar un árbol caído por una tormenta?', 'Sí. Mandanos fotos del árbol y del lugar, y coordinamos con el profesional asignado el corte, la extracción y el retiro de los restos. Si hay cables o riesgo para la casa, avisanos en el mensaje.'],
-      ['¿Hace falta autorización para talar un árbol en Pinamar o Cariló?', 'Puede hacer falta. En la zona forestada hay normas municipales que protegen el arbolado y pueden exigir autorización o reposición. Antes de cortar, el profesional asignado te orienta sobre qué corresponde en tu caso.'],
+      ['¿Hace falta autorización para talar un árbol en Pinamar o Cariló?', 'Sí. Según el Decreto 1292/2024 de la Municipalidad de Pinamar, toda poda o extracción de árboles en el Partido de Pinamar (que incluye Cariló, Valeria del Mar y Ostende) necesita autorización municipal. El profesional asignado te orienta sobre el trámite.'],
       ['¿Cortan el pasto de casas de veraneo?', 'Sí. Podemos hacerlo una vez antes de la temporada o con una frecuencia fija.'],
       ['¿Qué incluye la parquización?', 'Preparación del terreno, césped, plantas y canteros. Se define según el tamaño del terreno y el mantenimiento que quieras.'],
       ['¿Pueden trabajar si no estoy en la propiedad?', 'Sí. Coordinamos el acceso y te mandamos fotos del antes y el después.'],
@@ -509,9 +509,9 @@ export const servicePages = [
     description: 'Herrero en Pinamar: rejas, portones corredizos y elevadizos, estructuras de techo con perfil C, frentes, parrillas y carteles. Presupuesto por WhatsApp.',
     h1: 'Herrería en Pinamar: rejas, portones, estructuras y trabajos a medida',
     eyebrow: 'Herrería y estructuras metálicas',
-    lead: 'Herreros en Pinamar para rejas, portones corredizos y elevadizos, estructuras de techo, frentes completos, parrillas, carteles y todo tipo de trabajos de herrería en casas y locales de Pinamar. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
-    image: '/images/home-journey-poster.webp',
-    imageAlt: 'Ilustración 3D de una casa de la costa con deck y pérgola de madera entre pinos',
+    lead: 'Herreros en Pinamar para rejas, portones corredizos y elevadizos, estructuras de techo, frentes completos, parrillas, carteles y otros trabajos de herrería a medida para casas y locales. También trabajamos en Cariló, Valeria del Mar y Ostende.',
+    image: '/images/servicio-herreria.webp',
+    imageAlt: 'Herrero soldando el marco de un portón de hierro frente a una casa entre pinos',
     intent: 'herrería en Pinamar',
     covers: [
       'Rejas para ventanas, puertas, balcones y cerramientos de seguridad.',
@@ -575,7 +575,7 @@ export const servicePages = [
       {
         slug: 'parrillas-y-carteles',
         title: 'Parrillas, carteles y trabajos a medida',
-        eyebrow: 'Todo en herrería',
+        eyebrow: 'Herrería a medida',
         body: [
           'Parrillas, fogoneros, carteles para comercios, barandas, escaleras y piezas a medida. Si tenés una idea o una foto de referencia, mandala por WhatsApp y el profesional te prepara el presupuesto.'
         ],
@@ -607,9 +607,9 @@ export const servicePages = [
     description: 'Durlock en Pinamar: durlockero para tabiques, cielorrasos, revestimientos y placas de yeso con masilla. Construcción en seco. Presupuesto por WhatsApp.',
     h1: 'Durlock en Pinamar: durlockero para tabiques, cielorrasos y revestimientos',
     eyebrow: 'Construcción en seco',
-    lead: 'Durlockeros en Pinamar para dividir ambientes, bajar techos, revestir paredes y dejar las placas terminadas con masilla, listas para pintar: construcción en seco rápida y limpia. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
-    image: '/images/home-journey-poster.webp',
-    imageAlt: 'Ilustración 3D de una casa de la costa con deck y pérgola de madera entre pinos',
+    lead: 'Durlockeros en Pinamar para dividir ambientes, bajar techos, revestir paredes y dejar las placas terminadas con masilla, listas para pintar: construcción en seco rápida y limpia. También trabajamos en Cariló, Valeria del Mar y Ostende.',
+    image: '/images/servicio-durlock.webp',
+    imageAlt: 'Manos pasando masilla en la junta de un cielorraso de placas de yeso en una casa luminosa',
     intent: 'durlock en Pinamar',
     covers: [
       'Tabiques divisorios para separar o crear ambientes.',
@@ -676,9 +676,9 @@ export const servicePages = [
     description: 'Decks de madera en Pinamar: carpintero para construcción y colocación de decks, pérgolas y trabajos en madera a medida para casas. Presupuesto por WhatsApp.',
     h1: 'Decks de madera en Pinamar: carpintero para decks, pérgolas y trabajos a medida',
     eyebrow: 'Trabajos en madera',
-    lead: 'Carpinteros en Pinamar para construir y colocar decks de madera, pérgolas y trabajos en madera a medida, con maderas aptas para el exterior y el clima de Pinamar. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
-    image: '/images/home-journey-poster.webp',
-    imageAlt: 'Ilustración 3D de una casa de la costa con deck y pérgola de madera entre pinos',
+    lead: 'Carpinteros en Pinamar para construir y colocar decks de madera, pérgolas y trabajos en madera a medida, con maderas aptas para el exterior y el clima de la costa. También trabajamos en Cariló, Valeria del Mar y Ostende.',
+    image: '/images/servicio-carpinteria.webp',
+    imageAlt: 'Carpintero atornillando las tablas de un deck de madera junto a una pérgola entre pinos',
     intent: 'carpintería en Pinamar',
     covers: [
       'Decks de madera para patios, galerías y entradas.',
@@ -741,9 +741,9 @@ export const servicePages = [
     description: 'Movimientos de suelo en Pinamar: nivelación de terrenos, relleno con tierra o tosca y limpieza de terreno con pala mecánica o tractor. Presupuesto por WhatsApp.',
     h1: 'Movimientos de suelo en Pinamar: nivelación, relleno y limpieza de terreno',
     eyebrow: 'Pala mecánica y tractor',
-    lead: 'Movimientos de suelo en Pinamar para nivelar y rellenar terrenos y dejar el lote limpio, con pala mecánica o tractor según el trabajo. También trabajamos en Cariló, Valeria del Mar, Ostende y el resto de la costa.',
-    image: '/images/servicio-movimientos-de-suelo-3d.webp',
-    imageAlt: 'Ilustración 3D de una pala mecánica con su operario nivelando el terreno detrás de una casa entre pinos',
+    lead: 'Movimientos de suelo en Pinamar para nivelar y rellenar terrenos y dejar el lote limpio, con pala mecánica o tractor según el trabajo. También trabajamos en Cariló, Valeria del Mar y Ostende.',
+    image: '/images/servicio-movimientos-de-suelo.webp',
+    imageAlt: 'Pala mecánica amarilla nivelando un terreno arenoso al costado de una casa entre pinos',
     intent: 'movimientos de suelo en Pinamar',
     covers: [
       'Nivelación de terrenos y patios.',
@@ -788,7 +788,7 @@ export const servicePages = [
     ],
     gallery: {
       eyebrow: 'Trabajos realizados',
-      title: 'Algunos de nuestros movimientos de suelo',
+      title: 'Algunos de nuestros trabajos de movimientos de suelo',
       description: 'Nivelación, relleno y limpieza de terrenos en propiedades de Pinamar y la zona.'
     },
     faqs: [

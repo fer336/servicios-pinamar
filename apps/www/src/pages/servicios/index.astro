@@ -14,7 +14,7 @@ const breadcrumbSchema = {
   ]
 };
 ---
-<BaseLayout title="Servicios de Mantenimiento en Pinamar | Pintura, Plomería, Gas, Herrería y Durlock" description="Servicios de mantenimiento de propiedades en Pinamar: pintura, hidrolavado, plomería, gas, planos, fumigaciones con certificado, jardinería, herrería, durlock, carpintería y movimientos de suelo. Pedí presupuesto por WhatsApp." structuredData={[breadcrumbSchema]}>
+<BaseLayout title="Servicios de Mantenimiento en Pinamar | Pintura, Plomería y Gas" description="Servicios para tu casa en Pinamar: pintura, plomería, gas, electricidad, herrería, durlock, carpintería, jardinería, fumigaciones y movimientos de suelo." structuredData={[breadcrumbSchema]}>
   <Header />
   <main>
     <section class="section services-listing">
@@ -22,10 +22,10 @@ const breadcrumbSchema = {
         <header class="section-heading centered">
           <p class="eyebrow">Servicios de mantenimiento</p>
           <h1><span class="marker-sequence marker-heading" data-marker>Servicios de mantenimiento en Pinamar</span></h1>
-          <p class="lead">Ofrecemos pintura, hidrolavado, plomería, gas, planos, fumigaciones, jardinería, herrería, durlock, carpintería y movimientos de suelo para casas, comercios e inmobiliarias en Pinamar, Cariló, Valeria del Mar y Ostende.</p>
+          <p class="lead">Ofrecemos pintura, hidrolavado, plomería, gas, electricidad, planos, fumigaciones, jardinería, herrería, durlock, carpintería y movimientos de suelo para casas, comercios e inmobiliarias en Pinamar, Cariló, Valeria del Mar y Ostende.</p>
         </header>
         <div class="section-heading centered services-listing__intro">
-          <p>Si necesitás <a href="/servicios/pintura/">pintores en Pinamar</a>, <a href="/servicios/plomeria/">plomero en Pinamar</a>, <a href="/servicios/gas/">gasista matriculado en Pinamar</a>, <a href="/servicios/hidrolavado/">hidrolavado en Pinamar</a>, <a href="/servicios/herreria/">herrería en Pinamar</a>, <a href="/servicios/durlock/">durlock en Pinamar</a>, <a href="/servicios/carpinteria/">carpintería en Pinamar</a>, <a href="/servicios/movimientos-de-suelo/">movimientos de suelo en Pinamar</a>, <a href="/servicios/electricidad/">electricista en Pinamar</a> o <a href="/servicios/planos/">planos en Pinamar</a>, estas páginas explican el alcance de cada servicio sin duplicar contenido por localidad.</p>
+          <p>Si necesitás <a href="/servicios/pintura/">pintores en Pinamar</a>, <a href="/servicios/plomeria/">plomero en Pinamar</a>, <a href="/servicios/gas/">gasista matriculado en Pinamar</a>, <a href="/servicios/hidrolavado/">hidrolavado en Pinamar</a>, <a href="/servicios/herreria/">herrería en Pinamar</a>, <a href="/servicios/durlock/">durlock en Pinamar</a>, <a href="/servicios/carpinteria/">carpintería en Pinamar</a>, <a href="/servicios/movimientos-de-suelo/">movimientos de suelo en Pinamar</a>, <a href="/servicios/electricidad/">electricista en Pinamar</a> o <a href="/servicios/planos/">planos en Pinamar</a>, en cada página vas a encontrar qué incluye el servicio y las preguntas frecuentes.</p>
         </div>
         <div class="services-grid">
           {servicePages.map((service) => (
@@ -36,7 +36,7 @@ const breadcrumbSchema = {
                 <span class="service-icon"><Icon name="check" size={21} /></span>
                 <div>
                   <h3>{service.shortName}</h3>
-                  <p>{service.description}</p>
+                  <p>{service.description.replace(/\s*Presupuesto por WhatsApp\.?$/, '')}</p>
                   <a href={`/servicios/${service.slug}/`} aria-label={`Ver servicio de ${service.shortName.toLowerCase()} en Pinamar`}><Icon name="arrow" size={19} /></a>
                 </div>
               </div>
