@@ -73,3 +73,9 @@ assert.equal(/Casa en el bosque/i.test(journeyComponent), false, 'no "Casa en el
 assert.equal(client.includes('#enterTour'), false, 'the client does not look for the removed button');
 
 console.log('home-journey data ok');
+
+// User-chosen home lead (2026-12-08).
+assert.ok(
+  journeyComponent.includes("const lead = 'Mantenimiento de casas en Pinamar sin vueltas: nos contás qué necesitás, te conectamos con un profesional de la zona y te pasamos su presupuesto.';"),
+  'the home lead is the one the user chose'
+);
