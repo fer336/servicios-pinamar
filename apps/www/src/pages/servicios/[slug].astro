@@ -103,7 +103,7 @@ const structuredData = [serviceSchema, ...subtypeSchemas, faqSchema, breadcrumbS
         <figure class="service-hero__image" data-animate>
           <div class="service-hero__image-frame">
             <img src={service.image} alt={service.imageAlt} width="1122" height="1402" fetchpriority="high" decoding="async" />
-            <figcaption>{service.intent} · Pinamar, Cariló, Valeria del Mar y Ostende</figcaption>
+            <figcaption>{service.shortName} · Pinamar, Cariló, Valeria del Mar y Ostende</figcaption>
           </div>
           {hasWorks && <a class="button button-primary service-hero__works-cta" href={`/trabajos/?service=${service.slug}`}><Icon name="arrow" size={18} /> Ver trabajos realizados</a>}
         </figure>
@@ -180,7 +180,7 @@ const structuredData = [serviceSchema, ...subtypeSchemas, faqSchema, breadcrumbS
 
     <section class="zones section-small"><div class="container"><p class="eyebrow centered-text">Zonas de cobertura</p><div class="zones-grid">{serviceAreas.map((area) => <article data-animate><h3>{area}</h3><p>{service.shortName} para propiedades en {area}.</p></article>)}</div></div></section>
 
-    <section id="faq" class="section faq-section"><div class="container faq-layout"><header class="section-heading"><p class="eyebrow">Preguntas frecuentes</p><h2>Consultas sobre {service.shortName} en Pinamar</h2></header><div>{service.faqs.map(([q, a]) => <details><summary>{q}<span>+</span></summary><p>{a}</p></details>)}</div></div></section>
+    <section id="faq" class="section faq-section"><div class="container faq-layout"><header class="section-heading"><p class="eyebrow">Preguntas frecuentes</p><h2>Consultas sobre {service.shortName.toLowerCase()} en Pinamar</h2></header><div>{service.faqs.map(([q, a]) => <details><summary>{q}<span>+</span></summary><p>{a}</p></details>)}</div></div></section>
 
     <section class="section service-related">
       <div class="container">

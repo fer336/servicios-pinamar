@@ -21,10 +21,11 @@ const services = [
   { title: 'Durlock', description: 'Tabiques, cielorrasos y revestimientos con placas de yeso, con terminación con masilla lista para pintar.', image: '/images/home-journey-poster.webp', href: '/servicios/durlock/', ariaLabel: 'Ver servicio de durlock en Pinamar' },
   { title: 'Electricidad', description: 'Electricidad domiciliaria y de obras nuevas en Pinamar.', image: '/images/home-journey-poster.webp', href: '/servicios/electricidad/', ariaLabel: 'Ver servicio de electricidad en Pinamar' },
   { title: 'Carpintería', description: 'Decks de madera, pérgolas y trabajos en madera a medida para casas y propiedades de la costa.', image: '/images/home-journey-poster.webp', href: '/servicios/carpinteria/', ariaLabel: 'Ver servicio de carpintería en Pinamar' },
-  { title: 'Movimientos de suelo', description: 'Nivelación y relleno de terrenos y limpieza de lotes con pala mecánica o tractor en Pinamar.', image: '/images/servicio-movimientos-de-suelo-3d.webp', href: '/servicios/movimientos-de-suelo/', ariaLabel: 'Ver servicio de movimientos de suelo en Pinamar' }
+  { title: 'Movimientos de suelo', description: 'Nivelación y relleno de terrenos y limpieza de lotes con pala mecánica o tractor en Pinamar.', image: '/images/servicio-movimientos-de-suelo-3d.webp', href: '/servicios/movimientos-de-suelo/', ariaLabel: 'Ver servicio de movimientos de suelo en Pinamar' },
+  { title: 'Planos de gas y sanitarios', description: 'Planos de gas, sanitarios y de agua corriente para ampliaciones y viviendas nuevas, firmados por gasista matriculado.', image: '/images/servicio-planos.svg', href: '/servicios/planos/', ariaLabel: 'Ver servicio de planos en Pinamar' }
 ];
 const faqs = [
-  ['¿Realizan presupuestos en Pinamar?', 'Sí. Recibimos tu consulta y te enviamos el presupuesto elaborado por el profesional para trabajos de pintura, hidrolavado, plomería, gas, fumigaciones, jardinería, herrería, durlock, carpintería, movimientos de suelo y mantenimiento general en Pinamar. Podemos coordinar una visita o recibir fotos y videos por WhatsApp.'],
+  ['¿Realizan presupuestos en Pinamar?', 'Sí. Recibimos tu consulta y te enviamos el presupuesto elaborado por el profesional para trabajos de pintura, hidrolavado, plomería, gas, electricidad, planos, fumigaciones, jardinería, herrería, durlock, carpintería, movimientos de suelo y mantenimiento general en Pinamar. Podemos coordinar una visita o recibir fotos y videos por WhatsApp.'],
   ['¿Trabajan con propiedades cerradas?', 'Sí. Coordinamos con profesionales el mantenimiento de casas cerradas y propiedades de vacaciones. El profesional realiza las reparaciones necesarias y facilitamos el envío de fotografías o videos del avance.'],
   ['¿Atienden inmobiliarias y administradores?', 'Sí. Trabajamos con inmobiliarias, administradores y propietarios que necesitan mantenimiento, reparaciones y puesta a punto de propiedades de alquiler.'],
   ['¿Qué zonas cubren?', 'Trabajamos en Pinamar, Cariló, Valeria del Mar y Ostende.'],
@@ -54,19 +55,19 @@ const faqSchema = {
   }))
 };
 ---
-<BaseLayout title="Mantenimiento de Casas en Pinamar | Pintura, Plomería, Herrería y Jardinería" description="Mantenimiento de casas en Pinamar: pintura, plomería, gas, electricidad, herrería, durlock, carpintería, jardinería y fumigaciones. También en Cariló, Valeria y la costa." preloadImage="/images/home-journey-poster.webp" structuredData={[faqSchema]}>
+<BaseLayout title="Mantenimiento de Casas en Pinamar | Pintura, Plomería, Gas y Más" description="Mantenimiento de casas en Pinamar, Cariló, Valeria del Mar y Ostende: pintura, plomería, gas, electricidad, herrería, durlock, carpintería y más." preloadImage="/images/home-journey-poster.webp" structuredData={[faqSchema]}>
   <Header />
   <main>
     <HomeJourney />
 
     <section id="servicios" class="section services-section">
       <div class="container">
-        <header class="section-heading centered"><h2><span class="marker-sequence marker-heading" data-marker><span class="marker marker-word" style="--word-index:0">Servicios</span> <span class="marker marker-word" style="--word-index:1">de</span> <span class="marker marker-word" style="--word-index:2">mantenimiento</span> <span class="marker marker-word" style="--word-index:3">para</span> <span class="marker marker-word" style="--word-index:4">casas</span> <span class="marker marker-word" style="--word-index:5">en</span> <span class="marker marker-word" style="--word-index:6">Pinamar</span></span></h2><p>Mantenimiento de casas y propiedades en Pinamar: si buscás pintores, plomero, gasista, herrero, durlock, carpintero o hidrolavado en Pinamar, cada servicio tiene su página con alcance y preguntas frecuentes.</p></header>
+        <header class="section-heading centered"><h2><span class="marker-sequence marker-heading" data-marker><span class="marker marker-word" style="--word-index:0">Servicios</span> <span class="marker marker-word" style="--word-index:1">de</span> <span class="marker marker-word" style="--word-index:2">mantenimiento</span> <span class="marker marker-word" style="--word-index:3">para</span> <span class="marker marker-word" style="--word-index:4">casas</span> <span class="marker marker-word" style="--word-index:5">en</span> <span class="marker marker-word" style="--word-index:6">Pinamar</span></span></h2><p>Mantenimiento de casas y propiedades en Pinamar: si buscás pintores, plomero, gasista, herrero, durlockero, carpintero o hidrolavado en Pinamar, cada servicio tiene su página con alcance y preguntas frecuentes.</p></header>
         <div class="services-grid">{services.map((service) => <ServiceCard {...service} />)}</div>
         <div class="features-grid">
-          <Feature icon="shield" title="Profesionales de confianza" text="Seleccionados por su seriedad, compromiso y respeto, con alcance claro antes de empezar." />
-          <Feature icon="camera" title="Transparencia total" text="Te enviamos fotos del avance y te mantenemos informado." />
-          <Feature icon="pin" title="Conocemos la zona" text="Experiencia en mantenimiento de propiedades en Pinamar, Cariló, Valeria del Mar y Ostende." />
+          <Feature icon="shield" title="Profesionales de confianza" text="Alcance y presupuesto claros antes de empezar cada trabajo." />
+          <Feature icon="camera" title="Seguimiento con fotos" text="Te hacemos llegar fotos del avance cuando el profesional las envía." />
+          <Feature icon="pin" title="Conocemos la zona" text="Coordinamos trabajos en propiedades de Pinamar, Cariló, Valeria del Mar y Ostende." />
           <Feature icon="calendar" title="Disponibilidad todo el año" text="Mantenimiento de casas y comercios durante todo el año, incluso fuera de temporada." />
         </div>
       </div>
@@ -111,7 +112,7 @@ const faqSchema = {
     <section id="nosotros" class="section about-section">
       <div class="container about-grid">
         <article class="about-copy">
-          <h2><span class="marker-sequence marker-heading" data-marker>Equipo local de mantenimiento en Pinamar</span></h2>
+          <h2><span class="marker-sequence marker-heading" data-marker>Red local de profesionales de mantenimiento en Pinamar</span></h2>
           <p>{aboutText}</p>
           <p>También coordinamos trabajos en casas cerradas o de vacaciones, con fotos y videos del avance por WhatsApp cuando el profesional los envía.</p>
           <a class="button button-outline" href="/nosotros/">Conocer más</a>
@@ -120,7 +121,7 @@ const faqSchema = {
         <aside id="contacto" class="contact-card" data-animate>
           <p class="eyebrow">¿Hablamos?</p>
           <h2>Pedí tu presupuesto de mantenimiento en <span class="marker marker-light">Pinamar</span></h2>
-          <p>Contanos qué trabajo necesitás. Podemos coordinar una visita o recibir fotos y videos para evaluar pintura, hidrolavado, plomería, gas, fumigaciones, jardinería, herrería, durlock, carpintería, movimientos de suelo o reparaciones generales.</p>
+          <p>Contanos qué trabajo necesitás. Podemos coordinar una visita o recibir fotos y videos para evaluar pintura, hidrolavado, plomería, gas, electricidad, planos, fumigaciones, jardinería, herrería, durlock, carpintería, movimientos de suelo o reparaciones generales.</p>
           <ul><li><Icon name="check" size={18} /> Comunicación directa por WhatsApp</li><li><Icon name="check" size={18} /> Sin compromiso</li><li><Icon name="check" size={18} /> Coordinamos visita o recibimos fotos y videos</li></ul>
           <a class="button button-light" href={whatsapp} target="_blank" rel="noopener"><Icon name="whatsapp" size={19} /> Pedir presupuesto</a>
           <p class="partner-note partner-note-light">{partnerNote}</p>

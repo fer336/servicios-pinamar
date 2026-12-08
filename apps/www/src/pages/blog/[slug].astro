@@ -40,7 +40,7 @@ const blogPostingSchema = {
   headline: post.h1,
   description: post.description,
   datePublished: post.date,
-  dateModified: post.date,
+  dateModified: post.updated ?? post.date,
   inLanguage: 'es-AR',
   author: {
     '@type': 'Organization',
@@ -132,7 +132,7 @@ const structuredData = [blogPostingSchema, faqSchema, breadcrumbSchema];
       <div class="container faq-layout">
         <header class="section-heading">
           <p class="eyebrow">Preguntas frecuentes</p>
-          <h2>Consultas sobre {post.eyebrow.toLowerCase()} en Pinamar</h2>
+          <h2>¿Tenés una consulta sobre este tema en Pinamar?</h2>
         </header>
         <div>
           {post.faqs.map(([question, answer]) => <details><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}

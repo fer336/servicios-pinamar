@@ -77,7 +77,9 @@ for (const service of servicePages) {
   const [firstSentence, ...rest] = lead.split(/(?<=\.)\s/);
   assert.match(firstSentence, /Pinamar/, `${slug}: lead must open with Pinamar`);
   assert.equal(otherZones.test(firstSentence), false, `${slug}: other zones go after the first sentence`);
-  assert.match(rest.join(' '), /Cariló, Valeria del Mar, Ostende y el resto de la costa/, `${slug}: lead must close with the rest of the coverage`);
+  assert.match(rest.join(' '), /Cariló, Valeria del Mar y Ostende\.$/, `${slug}: lead must close with the rest of the coverage`);
+  // seo-geo-servicios S3: coverage is exactly the four zones, never an open-ended "resto de la costa".
+  assert.equal(/resto de la costa/.test(lead), false, `${slug}: lead must not claim coverage beyond the four zones`);
 }
 
 // Services the professionals do not offer: no automated/electric gates and no plastic-wood decks anywhere on the site.
