@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import { legalHolder } from '../../data/legal-holder';
+import { whatsappContact } from '../../data/service-pages';
 
 const baseUrl = 'https://www.serviciospinamar.com';
 const breadcrumbSchema = {
@@ -22,7 +24,8 @@ const breadcrumbSchema = {
         </header>
         <article>
           <h2>Identificación</h2>
-          <p>El sitio web <strong>serviciospinamar.com</strong> es operado por Servicios Pinamar, un emprendimiento local que conecta a clientes con profesionales de mantenimiento de propiedades, con domicilio en Pinamar, Provincia de Buenos Aires, Argentina.</p>
+          <p>El sitio web <strong>serviciospinamar.com</strong> es operado por Servicios Pinamar, nombre comercial de <strong>{legalHolder.name}</strong>, CUIT {legalHolder.cuit}, con domicilio en {legalHolder.address}.</p>
+          <p>Contacto: correo <a href={`mailto:${legalHolder.email}`}>{legalHolder.email}</a> o WhatsApp <a href={whatsappContact} target="_blank" rel="noopener">+54 9 2254 60-1304</a>.</p>
 
           <h2>Propiedad intelectual</h2>
           <p>Todos los contenidos del sitio web —incluyendo textos, imágenes, logotipos y diseño— son propiedad de Servicios Pinamar, salvo que se indique lo contrario. Queda prohibida la reproducción total o parcial sin autorización expresa.</p>

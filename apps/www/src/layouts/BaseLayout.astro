@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { legalHolder } from '../data/legal-holder';
 
 interface Props {
   title: string;
@@ -29,13 +30,18 @@ const localBusinessSchema = {
   '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'],
   '@id': `${siteUrl}#localbusiness`,
   name: 'Servicios Pinamar',
+  legalName: legalHolder.name,
+  taxID: legalHolder.cuit,
+  email: legalHolder.email,
   description,
   url: siteUrl,
   image: ogImage,
   telephone: '+54 9 2254 60-1304',
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Pinamar',
+    streetAddress: 'Corbeta Belfast 1422',
+    addressLocality: 'Valeria del Mar',
+    postalCode: '7167',
     addressRegion: 'Buenos Aires',
     addressCountry: 'AR'
   },
