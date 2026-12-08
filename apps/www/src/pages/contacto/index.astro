@@ -5,6 +5,7 @@ import Footer from '../../components/Footer.astro';
 import Icon from '../../components/Icon.astro';
 import { serviceAreas, whatsapp } from '../../data/service-pages';
 import { partnerNote } from '../../data/partner-copy';
+import { legalHolder } from '../../data/legal-holder';
 
 const baseUrl = 'https://www.serviciospinamar.com';
 const breadcrumbSchema = {
@@ -36,6 +37,7 @@ const breadcrumbSchema = {
           <div class="hero-actions" style="justify-content: center; margin-top: 1.5rem;">
             <a class="button button-primary" href={whatsapp} target="_blank" rel="noopener"><Icon name="whatsapp" size={19} /> Escribir por WhatsApp</a>
           </div>
+          <p style="margin-top: 1rem; font-size: 0.95rem;">También podés escribirnos a <a href={`mailto:${legalHolder.email}`}>{legalHolder.email}</a>.</p>
           <p class="partner-note" style="margin-left: auto; margin-right: auto;">{partnerNote}</p>
           <p style="margin-top: 1.5rem; font-size: 0.9rem;">Antes de contratar, leé cómo trabajamos en los <a href="/terminos-y-condiciones/">términos y condiciones</a>.</p>
           <p style="margin-top: 2rem; font-size: 0.9rem;">Cubrimos {serviceAreas.slice(0, -1).join(', ')} y {serviceAreas[serviceAreas.length - 1]}.</p>

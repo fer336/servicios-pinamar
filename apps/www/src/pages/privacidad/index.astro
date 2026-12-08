@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import { legalHolder } from '../../data/legal-holder';
 
 const baseUrl = 'https://www.serviciospinamar.com';
 const breadcrumbSchema = {
@@ -21,8 +22,11 @@ const breadcrumbSchema = {
           <h1>Política de Privacidad</h1>
         </header>
         <article>
+          <h2>Responsable</h2>
+          <p>El responsable del tratamiento de los datos es {legalHolder.name}, CUIT {legalHolder.cuit}, con domicilio en {legalHolder.address}. Para consultas sobre tus datos podés escribir a <a href={`mailto:${legalHolder.email}`}>{legalHolder.email}</a>.</p>
+
           <h2>Información que recopilamos</h2>
-          <p>No recopilamos información personal a través de formularios en el sitio. La comunicación con los clientes se realiza exclusivamente a través de WhatsApp, y la información compartida en ese canal se maneja de acuerdo con las políticas de privacidad de Meta Platforms.</p>
+          <p>No recopilamos información personal a través de formularios en el sitio. La comunicación con los clientes se realiza a través de WhatsApp o por correo electrónico, y la información compartida por WhatsApp se maneja de acuerdo con las políticas de privacidad de Meta Platforms.</p>
 
           <h2>Datos de navegación</h2>
           <p>Este sitio puede utilizar tecnologías de análisis web para obtener datos anónimos sobre la navegación (páginas visitadas, tiempo de permanencia, origen del tráfico). Estos datos no permiten identificar personalmente a los usuarios.</p>
