@@ -163,7 +163,6 @@ if (root) {
   host.addEventListener('click', () => {
     if (current === null || current < 0) open(0);
   });
-  find('#enterTour').onclick = () => open(0);
   find('#reset').onclick = () => go(-1);
   handle.onclick = () => setSheet(!sheet.classList.contains('open'));
   find('#previousService').onclick = () => go(current - 1);

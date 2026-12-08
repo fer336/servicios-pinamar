@@ -259,11 +259,14 @@
 }
 
 .hj .sheet.open{max-height:86svh}
-/* Small phones: keep the CTA in view by turning the overview options into a swipeable strip. */
-@media(max-width:780px) and (orientation:portrait) and (max-height:700px){
+/* Portrait phones: the overview options are a swipeable strip, so the title, the lead and the WhatsApp CTA
+   always stay in view (a 2-column grid of every service filled the sheet and pushed the CTA out). */
+@media(max-width:780px) and (orientation:portrait){
   .hj .stage:not(.tour) #choices{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
   .hj .stage:not(.tour) #choices :is(button,a){flex:0 0 auto;min-height:44px;white-space:nowrap}
   .hj .stage:not(.tour) .stepNav{display:flex}
+}
+@media(max-width:780px) and (orientation:portrait) and (max-height:700px){
   .hj .copy h1{font-size:25px}
 }
 @media(prefers-reduced-motion:reduce){.hj #visual .poster{transition:none}}
@@ -394,15 +397,6 @@
 .hj .stage.tour #choices a:hover{background:#e9eee6;color:#173f38}
 .hj .stage.tour #choices a[aria-current=true]{background:#173f38;color:#fff;padding:0 16px 0 13px}
 .hj .stage.tour #choices a[aria-current=true] .lbl{max-width:190px;opacity:1;margin-left:8px}
-/* Herrería capsule: hammer + two dots. */
-.hj .stage.tour #choices a[data-group]{background:#eef2ea;border-radius:0}
-.hj .stage.tour #choices a[data-group]:has(+ a[data-group]){border-radius:999px 0 0 999px}
-.hj .stage.tour #choices a[data-group]+a[data-group]{min-width:22px;padding:0 5px;border-radius:0}
-.hj .stage.tour #choices a[data-group]+a[data-group]:not(:has(+ a[data-group])){border-radius:0 999px 999px 0;padding-right:11px}
-.hj .stage.tour #choices a[data-group]+a[data-group] .ico{display:none}
-.hj .stage.tour #choices a[data-group]+a[data-group] .dot{display:block;width:7px;height:7px;border-radius:50%;background:#8aa292}
-.hj .stage.tour #choices a[data-group][aria-current=true][href]{background:#173f38;border-radius:999px;padding:0 16px 0 13px}
-.hj .stage.tour #choices a[data-group][aria-current=true] .dot{background:#fff}
 .hj .stage.tour #choices a:focus-visible{outline:2px solid #173f38;outline-offset:2px}
 @media(max-width:780px) and (orientation:portrait){
   .hj .stage.tour .chooser{transform:none;left:auto;width:auto;max-width:none;border-radius:0;box-shadow:none;background:transparent;border:0;border-top:1px solid #e1e6de;backdrop-filter:none;padding:6px 12px calc(10px + env(safe-area-inset-bottom))}
@@ -423,8 +417,3 @@
 .hj .stage.tour{position:fixed;inset:0;z-index:80;width:100%;max-width:none;height:100svh;margin:0;background:#fffdfa}
 html.hj-touring,html.hj-touring body{overflow:hidden;overscroll-behavior:none}
 .hj .stage:not(.tour) #visual{cursor:pointer}
-.hj .enterTour{display:none}
-.hj .stage:not(.tour) .enterTour{position:absolute;z-index:3;left:50%;bottom:18px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:0;border-radius:999px;background:#173f38;color:#fff;font:inherit;font-size:15px;font-weight:600;box-shadow:0 12px 30px rgba(16,35,38,.28);cursor:pointer;transition:transform .2s ease}
-.hj .stage:not(.tour) .enterTour:hover{transform:translateX(-50%) translateY(-2px)}
-.hj .stage:not(.tour) .enterTour:focus-visible{outline:2px solid #fff;outline-offset:3px}
-@media(max-width:780px) and (orientation:portrait){.hj .stage:not(.tour) .enterTour{bottom:46px;padding:10px 18px;font-size:14px}}
