@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { legalHolder } from '../data/legal-holder';
+import { businessSameAs, pageGraph } from '../data/page-schema';
 
 interface Props {
   title: string;
@@ -36,6 +37,7 @@ const localBusinessSchema = {
   description,
   url: siteUrl,
   image: ogImage,
+  sameAs: businessSameAs,
   telephone: '+54 9 2254 60-1304',
   address: {
     '@type': 'PostalAddress',
@@ -76,7 +78,7 @@ const localBusinessSchema = {
 
 const schema = {
   '@context': 'https://schema.org',
-  '@graph': [localBusinessSchema, ...structuredData]
+  '@graph': [localBusinessSchema, ...pageGraph({ url: pageCanonical, title, description }), ...structuredData]
 };
 ---
 <!doctype html>
