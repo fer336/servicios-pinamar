@@ -46,6 +46,8 @@ The site directs quote requests through WhatsApp: https://wa.me/5492254601304?te
 - Carpintería en Pinamar: https://www.serviciospinamar.com/servicios/carpinteria/
 - Movimientos de suelo en Pinamar: https://www.serviciospinamar.com/servicios/movimientos-de-suelo/
 - Electricista en Pinamar: https://www.serviciospinamar.com/servicios/electricidad/
+- Trabajos realizados: https://www.serviciospinamar.com/trabajos/
+- Blog: https://www.serviciospinamar.com/blog/
 - Sobre nosotros: https://www.serviciospinamar.com/nosotros/
 - Contacto: https://www.serviciospinamar.com/contacto/
 - Zonas de cobertura: https://www.serviciospinamar.com/zonas/
@@ -57,6 +59,15 @@ The site directs quote requests through WhatsApp: https://wa.me/5492254601304?te
 - Aviso legal: https://www.serviciospinamar.com/aviso-legal/
 - Política de privacidad: https://www.serviciospinamar.com/privacidad/
 - Sitemap: https://www.serviciospinamar.com/sitemap-index.xml
+
+## Guides
+
+- Qué es un gasista matriculado y por qué contratarlo: https://www.serviciospinamar.com/blog/gasista-matriculado/
+- Planos de gas: qué son y cuándo se necesitan: https://www.serviciospinamar.com/blog/planos-de-gas/
+- Planos sanitarios y de agua corriente: https://www.serviciospinamar.com/blog/planos-sanitarios-agua-corriente/
+- Cómo elegir un pintor en Pinamar (salitre y humedad): https://www.serviciospinamar.com/blog/elegir-pintor-pinamar/
+- Mosquitos en Pinamar: cuándo conviene fumigar: https://www.serviciospinamar.com/blog/mosquitos-pinamar-cuando-fumigar/
+- ¿Hace falta permiso para podar o talar un pino en Pinamar?: https://www.serviciospinamar.com/blog/permiso-poda-pinos-pinamar/
 
 ## Content Accuracy Notes
 

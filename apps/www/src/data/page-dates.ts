@@ -12,7 +12,7 @@ const pageDates: Record<string, string> = {
   '/blog/': '2026-11-20',
   '/trabajos/': '2026-12-08',
   '/contacto/': '2026-12-08',
-  '/nosotros/': '2026-12-08',
+  '/nosotros/': '2026-12-18',
   '/aviso-legal/': '2026-12-08',
   '/privacidad/': '2026-12-08',
   '/terminos-y-condiciones/': '2026-12-08',
